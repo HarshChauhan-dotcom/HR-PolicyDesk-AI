@@ -8,7 +8,7 @@ from pypdf import PdfReader
 
 # --- CONFIGURATION KEYS ---
 SUPABASE_URL = "https://uiwdauevziyivuzcgpah.supabase.co"
-SUPABASE_SERVICE_KEY = "sb_secret_gkVSSKbBtW7zvqkrLE-6cw_wBi2dUug" 
+SUPABASE_SERVICE_KEY = "YOUR_SUPABASE_KEY_HERE" 
 FOLDER_PATH = "./policies" # The folder where you put all your PDFs/TXTs
 
 def main():
