@@ -7,7 +7,7 @@ from langchain_core.documents import Document
 from pypdf import PdfReader
 
 # --- CONFIGURATION KEYS ---
-SUPABASE_URL = "https://uiwdauevziyivuzcgpah.supabase.co"
+SUPABASE_URL = "YOUR_SUPABASE_URL_HERE"
 SUPABASE_SERVICE_KEY = "YOUR_SUPABASE_KEY_HERE" 
 FOLDER_PATH = "./policies" # The folder where you put all your PDFs/TXTs
 
