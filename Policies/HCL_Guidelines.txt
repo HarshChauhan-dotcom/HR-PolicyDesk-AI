@@ -1,0 +1,215 @@
+HCL — HR POLICY HANDBOOK (SAMPLE / REPRESENTATIVE DOCUMENT)
+=============================================================
+NOTE: This is a representative sample document created for prototype
+and testing purposes. It is NOT an actual internal HCL document.
+Some details are based on publicly reported information; other
+details are illustrative and written to resemble a realistic HR
+handbook for RAG-pipeline testing. Do not present this as genuine
+internal company material.
+=============================================================
+
+
+SECTION 1 — WORK FROM OFFICE (WFO) POLICY
+
+1.1 Office Attendance Requirement
+Employees are expected to work from their assigned office location
+in line with their project's operating model. Most delivery teams
+follow a hybrid model requiring a minimum of 3 days per week in
+office, unless a project mandates full-time office presence.
+
+1.2 Attendance Tracking
+Attendance is recorded via badge access and the internal HRMS
+portal. Managers review team attendance patterns monthly as part of
+standard people operations.
+
+1.3 Attendance Exceptions
+Employees needing to work outside the standard attendance pattern
+for genuine reasons (medical, family emergency, local transit
+disruption) may raise an exception request through the HRMS portal,
+with manager approval, within 5 working days.
+
+1.4 Client-Mandated Office Days
+Where a client contractually requires full on-site presence, project
+staffing overrides the standard hybrid attendance policy for the
+duration of that engagement.
+
+
+SECTION 2 — LEAVE POLICY
+
+2.1 Leave Categories
+Confirmed employees are entitled to the following leave per
+calendar year:
+- Earned Leave (EL): 18 days per year, accrued monthly, carry-forward
+  capped at 60 days.
+- Casual and Sick Leave (CSL): combined pool of 12 days per year,
+  not eligible for carry-forward.
+
+2.2 Leave Application
+Planned leave should be applied for at least 3 working days in
+advance via the HRMS leave module. Sick leave may be regularized
+within 5 working days of return, with a medical certificate
+required for absences beyond 3 consecutive days.
+
+2.3 Maternity and Paternity Leave
+Maternity leave follows applicable statutory provisions. Paternity
+leave of 5 working days is available within 3 months of the child's
+birth.
+
+2.4 Leave Encashment
+Earned Leave beyond the carry-forward cap may be encashed annually
+during the leave encashment window announced by HR, subject to
+applicable tax rules.
+
+
+SECTION 3 — PROBATION POLICY
+
+3.1 Probation Period
+New employees are placed on probation for six (6) months from their
+date of joining. Probation may be extended by up to three (3)
+months at the discretion of the reporting manager and HR based on
+performance.
+
+3.2 Leave Entitlement During Probation
+Employees on probation are eligible for Casual and Sick Leave on a
+pro-rata basis. Earned Leave accrues during probation but cannot be
+availed or encashed until confirmation.
+
+3.3 Confirmation Process
+A formal performance review is conducted before the end of the
+probation period to determine confirmation. Upon confirmation, full
+leave benefits described in Section 2 become applicable.
+
+3.4 Attendance Requirement During Probation
+Employees on probation are generally required to follow full
+in-office attendance during their initial 3 months, transitioning to
+the standard hybrid pattern (Section 1.1) thereafter, subject to
+manager discretion.
+
+3.5 Termination During Probation
+Employment may be terminated by either party during probation with
+30 days' notice, or payment in lieu of notice, as specified in the
+offer letter.
+
+
+SECTION 4 — NOTICE PERIOD AND RESIGNATION POLICY
+
+4.1 Notice Period
+Confirmed employees are required to serve a notice period of 60
+days upon resignation, unless otherwise specified in their offer
+letter for senior or specialized roles.
+
+4.2 Buyout of Notice Period
+Employees may request to buy out part or all of the remaining
+notice period, subject to business and manager approval, calculated
+on last drawn basic salary.
+
+4.3 Knowledge Transfer and Exit Formalities
+A knowledge transfer plan and exit checklist, including asset
+return, must be completed and signed off before the last working
+day.
+
+4.4 Full and Final Settlement
+Full and final settlement is processed within 45 days of the last
+working day, covering pending reimbursements and leave encashment.
+
+
+SECTION 5 — WORKING HOURS AND SHIFT TIMING
+
+5.1 Standard Working Hours
+Standard working hours are 9 hours per day including a lunch break,
+five days a week, aligned to project requirements.
+
+5.2 Shift-Based Roles
+Employees on projects supporting international clients may be
+assigned rotational shifts, including night shifts, with shift
+allowance as per the applicable schedule.
+
+5.3 Flexible Start Time
+Where project requirements permit, employees may choose a start
+time within a 2-hour flexible window, provided standard daily hours
+are completed.
+
+
+SECTION 6 — EMPLOYEE REFERRAL POLICY
+
+6.1 Eligibility
+All confirmed employees may refer candidates via the internal
+referral portal. Employees on probation may submit referrals, but
+bonus payout is held until confirmation.
+
+6.2 Referral Bonus
+Referral bonus is paid in two installments: 50% upon the referred
+candidate completing 90 days, and 50% upon completing 6 months of
+employment, with amounts varying by position level.
+
+6.3 Exclusions
+Candidates who interviewed with the company in the preceding 6
+months, or immediate family members of the referrer, are not
+eligible for a referral bonus.
+
+
+SECTION 7 — TRAVEL AND REIMBURSEMENT POLICY
+
+7.1 Official Travel
+Employees travelling for work may book travel and accommodation as
+per the entitlement grid for their band, available on the internal
+travel portal.
+
+7.2 Reimbursement Submission
+Expense claims must be submitted within 30 days of the expense
+being incurred, with original receipts or digital proof of payment.
+
+7.3 Local Conveyance
+Local conveyance for client meetings or inter-office work may be
+claimed as per actuals, subject to a monthly cap set by finance.
+
+
+SECTION 8 — PUBLIC HOLIDAYS
+
+8.1 Holiday Calendar
+A holiday calendar covering national, festival, and regional
+holidays is published annually by HR and may vary by work location.
+
+8.2 Restricted Holidays
+Employees may avail up to 2 Restricted Holidays (RH) per year from
+an optional list published with the annual calendar, applied for in
+advance and not eligible for carry-forward or encashment.
+
+
+SECTION 9 — CODE OF CONDUCT AND WORKPLACE HARASSMENT POLICY
+
+9.1 Code of Conduct
+Employees are expected to maintain integrity, avoid conflicts of
+interest, and protect client and company confidential information
+at all times.
+
+9.2 Prevention of Sexual Harassment (POSH)
+The company follows a zero-tolerance policy on workplace harassment.
+Complaints may be raised confidentially with the Internal Committee
+(IC) and are investigated within statutory timelines of 90 days.
+
+9.3 Non-Retaliation
+Employees raising good-faith complaints or participating in
+investigations under this policy are protected from retaliation.
+
+
+SECTION 10 — PERFORMANCE APPRAISAL CYCLE
+
+10.1 Appraisal Frequency
+Performance appraisals are conducted annually with a mid-year
+check-in, determining variable pay and promotion eligibility.
+
+10.2 Goal Setting
+Employees set individual goals with their reporting manager at the
+start of each cycle via the performance management system.
+
+10.3 Rating Scale
+Performance is rated on a 5-point scale from "Outstanding" to
+"Needs Improvement." Employees rated "Needs Improvement" for two
+consecutive cycles may be placed on a formal Performance Improvement
+Plan (PIP).
+
+
+=============================================================
+END OF SAMPLE DOCUMENT — HCL HR POLICY HANDBOOK
+=============================================================

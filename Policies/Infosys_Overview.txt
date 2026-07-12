@@ -1,0 +1,224 @@
+INFOSYS — HR POLICY HANDBOOK (SAMPLE / REPRESENTATIVE DOCUMENT)
+=============================================================
+NOTE: This is a representative sample document created for prototype
+and testing purposes. It is NOT an actual internal Infosys document.
+Some details are based on publicly reported information; other
+details are illustrative and written to resemble a realistic HR
+handbook for RAG-pipeline testing. Do not present this as genuine
+internal company material.
+=============================================================
+
+
+SECTION 1 — WORK FROM OFFICE (WFO) POLICY
+
+1.1 Office Attendance Requirement
+Confirmed employees are expected to work from their assigned base
+office location at least 10 days per month, in line with the
+company's hybrid work framework. Specific attendance requirements
+may vary by project and client engagement.
+
+1.2 Automated Attendance Tracking
+Attendance is tracked digitally through badge swipes and the
+internal HR portal. Employees falling short of the monthly
+attendance requirement are automatically flagged in the compliance
+system, and repeated shortfalls are escalated to the reporting
+manager.
+
+1.3 Attendance Regularization
+Employees who miss a swipe or have a genuine reason for an
+attendance gap may raise a regularization request through the HR
+portal within 7 days of the concerned date, along with a brief
+reason.
+
+1.4 Project-Specific Exceptions
+Employees on projects with an explicit remote-work agreement with
+the client are exempt from the standard office attendance
+requirement, subject to written confirmation from the project
+manager.
+
+
+SECTION 2 — LEAVE POLICY
+
+2.1 Leave Categories
+Confirmed employees are eligible for the following leave types
+per calendar year:
+- Earned Leave (EL): 15 days per year, accrued monthly, carry-forward
+  capped at 45 days.
+- Sick Leave (SL): 6 days per year, credited annually.
+- Casual Leave (CL): 6 days per year, credited annually, not
+  eligible for carry-forward.
+
+2.2 Leave Application
+Planned leave must be applied for at least 2 working days in
+advance through the HR self-service portal. Unplanned/sick leave
+may be regularized within 3 working days of resuming work.
+
+2.3 Maternity and Paternity Leave
+Maternity leave is provided as per applicable statutory
+requirements. Paternity leave of 5 working days is available,
+to be availed within 3 months of the child's birth.
+
+2.4 Leave Encashment
+Earned Leave beyond the carry-forward cap is automatically
+encashed at the end of the leave year, based on the employee's
+last drawn basic salary.
+
+
+SECTION 3 — PROBATION POLICY
+
+3.1 Probation Period
+All new employees are placed on probation for six (6) months from
+their date of joining. The probation period may be extended by up
+to three (3) months based on performance review outcomes, at the
+discretion of the reporting manager and HR.
+
+3.2 Leave Entitlement During Probation
+Employees on probation are eligible for Casual Leave and Sick
+Leave on a pro-rata basis. Earned Leave accrues from the date of
+joining but may only be availed after confirmation.
+
+3.3 Confirmation Process
+Confirmation is subject to a formal performance evaluation
+conducted before the end of the probation period. Employees who do
+not meet confirmation criteria may have their probation extended
+or, in limited cases, employment discontinued as per the offer
+letter terms.
+
+3.4 Attendance Requirement During Probation
+Employees on probation are expected to meet the full monthly
+office attendance requirement described in Section 1.1, with no
+project-specific exceptions during this period.
+
+3.5 Termination During Probation
+Employment may be terminated by either party during probation with
+15 days' written notice, or payment in lieu of notice.
+
+
+SECTION 4 — NOTICE PERIOD AND RESIGNATION POLICY
+
+4.1 Notice Period
+Confirmed employees are required to serve a notice period of 60
+days upon resignation for most bands; senior bands may have a
+notice period of up to 90 days as specified in their offer letter.
+
+4.2 Buyout of Notice Period
+Employees may request a partial or full notice period buyout,
+subject to business approval. Buyout is calculated on the last
+drawn basic salary for the unserved period.
+
+4.3 Exit Formalities
+Employees must complete knowledge transfer, asset return, and exit
+clearance through the HR portal before their last working day.
+
+4.4 Full and Final Settlement
+Final settlement, including any pending reimbursements and leave
+encashment, is processed within 45 days of the last working day.
+
+
+SECTION 5 — WORKING HOURS AND SHIFT TIMING
+
+5.1 Standard Working Hours
+Standard working hours are 9 hours per day inclusive of breaks,
+five to six days a week depending on project requirements.
+
+5.2 Shift-Based Roles
+Employees supporting international clients may be assigned
+rotational shifts, including night shifts, with applicable shift
+allowance as per the schedule communicated by the project HR
+business partner.
+
+5.3 Flexible Timing
+Where project requirements allow, a flexible start time within a
+1.5-hour window is permitted, provided total working hours for the
+day are completed.
+
+
+SECTION 6 — EMPLOYEE REFERRAL POLICY
+
+6.1 Eligibility
+All confirmed employees may refer candidates through the internal
+referral portal. Referral bonus payout is withheld for referrals
+made while the referring employee is on probation, until they are
+confirmed.
+
+6.2 Referral Bonus
+Referral bonus is paid in two installments: 50% on the referred
+candidate joining and completing 90 days, and 50% on completing 6
+months, with amounts varying by role level.
+
+6.3 Exclusions
+Referrals of candidates who have interviewed with the company in
+the past 6 months, or immediate family members, are not eligible
+for a referral bonus.
+
+
+SECTION 7 — TRAVEL AND REIMBURSEMENT POLICY
+
+7.1 Domestic and International Travel
+Employees travelling for official work may book travel and stay as
+per the entitlement grid applicable to their band, available on the
+internal travel portal.
+
+7.2 Reimbursement Submission
+Expense claims must be submitted within 30 days of the expense
+being incurred, with valid receipts. Late claims require additional
+manager and finance approval.
+
+7.3 Local Conveyance
+Local conveyance for client visits or inter-office travel may be
+claimed as per actuals, subject to a monthly cap set by finance.
+
+
+SECTION 8 — PUBLIC HOLIDAYS
+
+8.1 Holiday Calendar
+An annual holiday calendar covering national and regional holidays
+is published by HR at the start of each calendar year, and may vary
+by base location.
+
+8.2 Restricted Holidays
+Employees may avail up to 3 Restricted Holidays (RH) per year from
+an optional list published with the annual calendar. RH days must
+be applied for in advance and are not eligible for carry-forward.
+
+
+SECTION 9 — CODE OF CONDUCT AND WORKPLACE HARASSMENT POLICY
+
+9.1 Code of Conduct
+Employees are expected to act with integrity, avoid conflicts of
+interest, and safeguard client and company confidential information
+at all times.
+
+9.2 Prevention of Sexual Harassment (POSH)
+The company maintains a zero-tolerance policy toward workplace
+harassment. Complaints may be raised confidentially with the
+Internal Committee (IC), and are investigated and resolved within
+90 days as per statutory timelines.
+
+9.3 Non-Retaliation
+Employees raising a good-faith complaint, or participating in an
+investigation under this policy, are protected from retaliation.
+
+
+SECTION 10 — PERFORMANCE APPRAISAL CYCLE
+
+10.1 Appraisal Frequency
+Performance appraisals are conducted annually, with a mid-year
+check-in. Annual ratings determine variable pay and promotion
+eligibility.
+
+10.2 Goal Setting
+Employees set goals in consultation with their reporting manager at
+the start of each appraisal cycle via the internal performance
+management system.
+
+10.3 Rating Scale
+Performance is rated on a 4-point scale from "Outstanding" to
+"Below Expectations." Employees rated "Below Expectations" for two
+consecutive cycles may be placed on a formal Performance Improvement
+Plan (PIP).
+
+
+=============================================================
+END OF SAMPLE DOCUMENT — INFOSYS HR POLICY HANDBOOK
+=============================================================
